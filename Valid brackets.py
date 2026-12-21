@@ -26,4 +26,7 @@ s = input("Enter parentheses: ")
 solution = Solution()
 result = solution.isValid(s)
 
-print("Output:", result)
+if result:
+    print("[+] Done")
+else:
+    print("[-] Wrong")
